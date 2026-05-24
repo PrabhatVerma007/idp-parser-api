@@ -68,3 +68,98 @@ S3 Upload Success: logs/sample_test_document.docx_84bb1b28-9c6d-4129-886e-b43ca9
 INFO
 Document Processed Successfully: 84bb1b28-9c6d-4129-886e-b43ca9c37a8f
 
+
+2026-05-24 15:41:09,903
+INFO
+Document Received: 3fb06064-c0a4-47a3-88df-e8a839f7c7e3
+
+
+2026-05-24 15:41:10,477
+INFO
+S3 Upload Success: raw-files/sample_test_document.docx_3fb06064-c0a4-47a3-88df-e8a839f7c7e3
+
+
+2026-05-24 15:41:10,477
+INFO
+Routing File: sample_test_document.docx
+
+
+2026-05-24 15:41:12,263
+ERROR
+API Failure: 'raw_text'
+
+
+2026-05-24 15:43:13,098
+INFO
+Document Received: 02be358a-e903-4a03-8176-02a26a5d569c
+
+
+2026-05-24 15:43:13,420
+INFO
+S3 Upload Success: raw-files/sample_test_document.docx_02be358a-e903-4a03-8176-02a26a5d569c
+
+
+2026-05-24 15:43:13,421
+INFO
+Routing File: sample_test_document.docx
+
+
+2026-05-24 15:43:18,052
+ERROR
+API Failure: 'raw_text'
+
+
+2026-05-24 15:44:15,237
+INFO
+Document Received: cd0e9382-7260-4474-ae83-af2930e453a8
+
+
+2026-05-24 15:44:15,591
+INFO
+S3 Upload Success: raw-files/sample_test_document.docx_cd0e9382-7260-4474-ae83-af2930e453a8
+
+
+2026-05-24 15:44:15,592
+INFO
+Routing File: sample_test_document.docx
+
+
+2026-05-24 15:46:10,789
+ERROR
+API Failure: 'raw_text'
+
+
+2026-05-24 15:48:47,430
+INFO
+Document Received: 207bab11-dd0d-40b8-9620-87488370185a
+
+
+2026-05-24 15:48:47,775
+INFO
+S3 Upload Success: raw-files/sample_test_document.docx_207bab11-dd0d-40b8-9620-87488370185a
+
+
+2026-05-24 15:48:47,775
+INFO
+Routing File: sample_test_document.docx
+
+
+2026-05-24 15:48:49,361
+INFO
+S3 Upload Success: parsed-text/sample_test_document.docx_207bab11-dd0d-40b8-9620-87488370185a.txt
+
+
+2026-05-24 15:48:49,422
+INFO
+S3 Upload Success: json-output/sample_test_document.docx_207bab11-dd0d-40b8-9620-87488370185a.json
+
+
+2026-05-24 15:48:49,490
+INFO
+S3 Upload Success: logs/sample_test_document.docx_207bab11-dd0d-40b8-9620-87488370185a.json
+
+
+2026-05-24 15:48:49,491
+INFO
+Document Processed Successfully: 207bab11-dd0d-40b8-9620-87488370185a
+

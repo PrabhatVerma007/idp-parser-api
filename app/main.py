@@ -111,9 +111,15 @@ async def parse(payload: FilePayload):
 
             return result
 
+        # EXTRACT DOCUMENT DATA
+        document_data = result["document"]
+
+        # EXTRACT CLASSIFICATION DATA
+        classification_data = result["classification"]
+
         # STORE PARSED TEXT
         parsed_text_bytes = (
-            result["raw_text"]
+            document_data["raw_text"]
             .encode("utf-8")
         )
 
@@ -141,7 +147,7 @@ async def parse(payload: FilePayload):
                 current_timestamp(),
 
             "parser":
-                result["metadata"].get(
+                document_data["metadata"].get(
                     "parser",
                     ""
                 ),
@@ -171,9 +177,14 @@ async def parse(payload: FilePayload):
                     payload.timestamp
             },
 
-            "document": result,
+            "document":
+                document_data,
 
-            "metadata": metadata_json
+            "classification":
+                classification_data,
+
+            "metadata":
+                metadata_json
         }
 
         # CONVERT JSON TO BYTES
