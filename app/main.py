@@ -1,20 +1,27 @@
-from fastapi import FastAPI, UploadFile, File
+from fastapi import FastAPI, Request
+
 from app.parsers.router import parse_document
 
 app = FastAPI()
 
-@app.get("/")
-async def home():
-    return {"message": "IDP Parser Running"}
 
 @app.post("/parse")
-async def parse(file: UploadFile = File(...)):
+async def parse(request: Request):
 
-    contents = await file.read()
+    form = await request.form()
+
+    uploaded_file = form.get("file")
+
+    if not uploaded_file:
+        return {
+            "error": "No file uploaded"
+        }
+
+    file_bytes = await uploaded_file.read()
 
     result = await parse_document(
-        file.filename,
-        contents
+        uploaded_file.filename,
+        file_bytes
     )
 
     return result
