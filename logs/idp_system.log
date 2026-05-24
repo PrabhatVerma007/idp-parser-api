@@ -1,0 +1,70 @@
+
+2026-05-24 14:37:17,037
+INFO
+Document Received: adedabe5-e401-43c7-acf8-252e49b342bc
+
+
+2026-05-24 14:37:17,639
+INFO
+S3 Upload Success: raw-files/adedabe5-e401-43c7-acf8-252e49b342bc_sample_test_document.docx
+
+
+2026-05-24 14:37:17,640
+INFO
+Routing File: sample_test_document.docx
+
+
+2026-05-24 14:37:17,714
+INFO
+S3 Upload Success: parsed-text/adedabe5-e401-43c7-acf8-252e49b342bc.txt
+
+
+2026-05-24 14:37:17,765
+INFO
+S3 Upload Success: json-output/adedabe5-e401-43c7-acf8-252e49b342bc.json
+
+
+2026-05-24 14:37:17,821
+INFO
+S3 Upload Success: logs/adedabe5-e401-43c7-acf8-252e49b342bc.json
+
+
+2026-05-24 14:37:17,822
+INFO
+Document Processed Successfully: adedabe5-e401-43c7-acf8-252e49b342bc
+
+
+2026-05-24 14:43:12,772
+INFO
+Document Received: 84bb1b28-9c6d-4129-886e-b43ca9c37a8f
+
+
+2026-05-24 14:43:13,126
+INFO
+S3 Upload Success: raw-files/sample_test_document.docx_84bb1b28-9c6d-4129-886e-b43ca9c37a8f
+
+
+2026-05-24 14:43:13,127
+INFO
+Routing File: sample_test_document.docx
+
+
+2026-05-24 14:43:13,191
+INFO
+S3 Upload Success: parsed-text/sample_test_document.docx_84bb1b28-9c6d-4129-886e-b43ca9c37a8f.txt
+
+
+2026-05-24 14:43:13,250
+INFO
+S3 Upload Success: json-output/sample_test_document.docx_84bb1b28-9c6d-4129-886e-b43ca9c37a8f.json
+
+
+2026-05-24 14:43:13,307
+INFO
+S3 Upload Success: logs/sample_test_document.docx_84bb1b28-9c6d-4129-886e-b43ca9c37a8f.json
+
+
+2026-05-24 14:43:13,307
+INFO
+Document Processed Successfully: 84bb1b28-9c6d-4129-886e-b43ca9c37a8f
+

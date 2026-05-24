@@ -1,39 +1,48 @@
 import pytesseract
 
-from pdf2image import convert_from_bytes
 from PIL import Image
+
 from io import BytesIO
 
-
-# OCR FOR PDF
-async def run_ocr(file_bytes):
-
-    images = convert_from_bytes(file_bytes)
-
-    text = ""
-
-    for image in images:
-
-        extracted = pytesseract.image_to_string(image)
-
-        text += extracted + "\n"
-
-    return text
+from app.utils.logger import logger
 
 
-# OCR FOR IMAGES
-async def parse_image(file_bytes):
+async def parse_image(
+    file_bytes
+):
 
-    image = Image.open(BytesIO(file_bytes))
+    try:
 
-    extracted_text = pytesseract.image_to_string(image)
+        image = Image.open(
+            BytesIO(file_bytes)
+        )
 
-    return {
-        "raw_text": extracted_text,
+        extracted_text = (
+            pytesseract.image_to_string(
+                image
+            )
+        )
 
-        "tables": [],
+        logger.info(
+            "OCR Extraction Success"
+        )
 
-        "metadata": {
-            "parser": "tesseract-image-ocr"
+        return {
+
+            "raw_text":
+                extracted_text,
+
+            "tables": [],
+
+            "metadata": {
+                "parser": "tesseract-ocr"
+            }
         }
-    }
+
+    except Exception as e:
+
+        logger.error(
+            f"OCR Failure: {str(e)}"
+        )
+
+        raise e

@@ -1,7 +1,7 @@
 import pdfplumber
 from io import BytesIO
 
-from .ocr_parser import run_ocr
+from .ocr_parser import parse_image
 
 
 async def parse_pdf(file_bytes):
